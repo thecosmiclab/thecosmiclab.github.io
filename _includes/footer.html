@@ -5,6 +5,9 @@
       <p class="contact">
         {{ site.lab.pi.name }} · {{ site.lab.pi.title }}<br>
         {{ site.lab.pi.school }}, {{ site.lab.institution }}<br>
+        {%- if site.lab.pi.lab_room %}
+        Lab: {{ site.lab.pi.lab_room }}<br>
+        {%- endif %}
         <a href="mailto:{{ site.lab.pi.email }}">{{ site.lab.pi.email }}</a>
       </p>
     </div>

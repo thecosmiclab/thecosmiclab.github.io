@@ -31,8 +31,12 @@ lab:
     korean: 이현욱
     title: Assistant Professor
     school: Graduate School of Advanced Semiconductor Engineering
+    # Shown under the primary school on the People page only. Delete to hide.
+    joint: "Also affiliated with the Department of AX"
     email: hyunwuklee@gist.ac.kr
     office: "GIST EECS Building A, Room 207"
+    # The graduate students' room. Shown on the People page and in the footer.
+    lab_room: "GIST EECS Building A, Room 301"
     photo: /assets/img/people/hyunwuk-lee.jpg
     # Delete any line whose URL you do not have — an entry is only rendered
     # if it is here, so there are no dead links.
@@ -56,10 +60,10 @@ lab:
     # No dates here on purpose: the admissions office owns the schedule, and
     # the phrase "GIST graduate admissions" in open_body becomes a link to
     # admissions_url on the page.
-    open_headline: "Ph.D., M.S., and undergraduate researchers for Spring and Fall 2027"
+    open_headline: "Ph.D., M.S., and undergraduate researchers for Fall 2027"
     open_body: >-
-      Applications are now open through GIST graduate admissions. We recommend
-      emailing the PI before you apply.
+      Applications go through GIST graduate admissions. We recommend emailing
+      the PI before the application period opens.
     # Each line below is optional. "summer and winter research internships"
     # links to the internship section, "guidelines below" to the postdoc one.
     open_notes:
@@ -85,12 +89,11 @@ lab:
   # path or a full URL.
   home_notices:
     - label: "Notice"
-      title: "Winter research internships"
+      title: "Graduate students"
       text: >-
-        The department will open the call for winter research interns in
-        mid-November.
+        We are recruiting Ph.D. and M.S. students for Fall 2027.
       link_label: "Details"
-      href: "/join/#internship"
+      href: "/join/"
     - label: "Notice"
       title: "Postdoctoral position"
       text: >-

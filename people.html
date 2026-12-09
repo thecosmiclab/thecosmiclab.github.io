@@ -45,7 +45,7 @@ title: People
     <div>
       <h2 class="name">{{ site.lab.pi.name }}</h2>
       <p class="affil">{{ site.lab.pi.title }} · {{ site.lab.institution }}</p>
-      <p class="affil" style="font-weight:500">{{ site.lab.pi.school }}<br>{{ site.lab.pi.office }}</p>
+      <p class="affil" style="font-weight:500">{{ site.lab.pi.school }}<br>{% if site.lab.pi.joint %}{{ site.lab.pi.joint }}<br>{% endif %}Office: {{ site.lab.pi.office }}{% if site.lab.pi.lab_room %}<br>Lab: {{ site.lab.pi.lab_room }}{% endif %}</p>
       <p class="bio">{{ site.lab.pi.bio }}</p>
       <p class="bio" style="margin-top:8px"><a href="mailto:{{ site.lab.pi.email }}">{{ site.lab.pi.email }}</a></p>
       <div class="linkrow">
