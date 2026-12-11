@@ -28,5 +28,14 @@ groups:
     label: Undergraduate researchers
     members: []
 
+# Vacation research interns: names only, no photos, school, or year. They are
+# listed apart from members, do not count toward the head count, and each
+# term block is deleted once that internship ends. Add names only after the
+# intern has agreed to be listed. `korean` is optional.
+interns: []
+#  - term: "Dec 2026 - Feb 2027"
+#    members:
+#      - { name: "English Name", korean: "한글 이름" }
+
 alumni: []
 #  - { name: "Minji Yoon", korean: "윤민지", degree: "M.S. · 2027-2029", now: "now at [affiliation]" }

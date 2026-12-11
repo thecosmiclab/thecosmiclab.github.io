@@ -89,6 +89,21 @@ title: People
   {%- endfor -%}
   {%- endif -%}
 
+  {%- if site.data.people.interns.size > 0 -%}
+  <div class="bar" aria-hidden="true"></div>
+  <div class="sec-head"><h2>Research interns</h2></div>
+  {%- for t in site.data.people.interns -%}
+    {%- if t.members.size > 0 -%}
+    <h3 class="t-13b c-slate" style="margin:32px 0 4px">{{ t.term }}</h3>
+    <ul>
+      {%- for m in t.members -%}
+      <li class="row-intern"><span class="name">{{ m.name }}</span>{% if m.korean %} <span class="korean">{{ m.korean }}</span>{% endif %}</li>
+      {%- endfor -%}
+    </ul>
+    {%- endif -%}
+  {%- endfor -%}
+  {%- endif -%}
+
   {%- if site.data.people.alumni.size > 0 -%}
   <div class="bar" aria-hidden="true"></div>
   <div class="sec-head"><h2>Alumni</h2></div>

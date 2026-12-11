@@ -463,6 +463,9 @@ main{flex:1}
 .row-alumni{display:grid;grid-template-columns:200px 1fr 220px;gap:16px;align-items:baseline;
   padding:14px 0;box-shadow:inset 0 -1px 0 var(--line)}
 .row-alumni .name{font-size:15px;line-height:22px;letter-spacing:0.0096em;font-weight:600;color:var(--ink)}
+.row-intern{padding:14px 0;box-shadow:inset 0 -1px 0 var(--line)}
+.row-intern .name{font-size:15px;line-height:22px;letter-spacing:0.0096em;font-weight:600;color:var(--ink)}
+.row-intern .korean{margin-left:8px;font-size:14px;line-height:22px;letter-spacing:0.0145em;font-weight:500;color:var(--slate)}
 .row-alumni .deg,.row-alumni .now{font-size:14px;line-height:22px;letter-spacing:0.0145em;
   font-weight:500;color:var(--slate)}
 
