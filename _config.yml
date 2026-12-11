@@ -65,14 +65,14 @@ lab:
       Applications go through GIST graduate admissions. We recommend emailing
       the PI before the application period opens.
     # Each line below is optional. "summer and winter research internships"
-    # links to the internship section, "guidelines below" to the postdoc one.
+    # links to the internship section, "Postdoctoral researchers" to the postdoc one.
     open_notes:
       - >-
         Undergraduates can join through GIST's summer and winter research
         internships.
       - >-
         We also have one funded one-year postdoctoral position starting in 2027
-        or 2028. See the guidelines below.
+        or 2028. See Postdoctoral researchers below.
     closed_headline: "We are not recruiting at the moment"
     closed_body: >-
       Watch this page for the next intake, or email the PI to be told when it

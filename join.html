@@ -30,7 +30,7 @@ flag: show_join
       {%- if open -%}
       {%- capture admissions_link %}<a href="{{ site.lab.admissions_url }}"{% include external.html href=site.lab.admissions_url %}>GIST graduate admissions</a>{% endcapture -%}
       <p class="d">{{ site.lab.recruiting.open_body | replace: "GIST graduate admissions", admissions_link }}</p>
-      {%- for note in site.lab.recruiting.open_notes %}<p class="d">{{ note | replace: "summer and winter research internships", '<a href="#internship">summer and winter research internships</a>' | replace: "guidelines below", '<a href="#postdoc">guidelines below</a>' }}</p>{% endfor -%}
+      {%- for note in site.lab.recruiting.open_notes %}<p class="d">{{ note | replace: "summer and winter research internships", '<a href="#internship">summer and winter research internships</a>' | replace: "Postdoctoral researchers", '<a href="#postdoc">Postdoctoral researchers</a>' }}</p>{% endfor -%}
       {%- else -%}
       <p class="d">{{ site.lab.recruiting.closed_body }}</p>
       {%- endif -%}
@@ -88,6 +88,7 @@ flag: show_join
   </div>
 
   <div class="bar" aria-hidden="true"></div>
+  <div class="fill-view">
   <div class="sec-head" id="postdoc"><h2>Postdoctoral researchers</h2></div>
   <div style="margin-top:20px;max-width:var(--measure-join);display:flex;flex-direction:column;gap:14px">
     <p class="t-16 c-prose pretty">The lab has one funded one-year postdoctoral position, starting at any point in 2027 or 2028. The lab selects the candidate directly, so your email to the PI is the application.</p>
@@ -105,4 +106,5 @@ flag: show_join
   <h2 class="t-22 c-ink" style="margin-top:6px">Industry and academic collaboration</h2>
   <p class="t-16 c-prose pretty" style="margin-top:12px;max-width:var(--measure-join)">We welcome academic and industry collaborations aimed at resolving fundamental system bottlenecks through hardware-software co-design. For joint research inquiries, please contact the PI directly.</p>
   <p style="margin-top:12px"><a class="tap" href="mailto:{{ site.lab.pi.email }}">{{ site.lab.pi.email }}</a></p>
+  </div>
 </div>
