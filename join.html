@@ -15,6 +15,7 @@ flag: show_join
 {%- assign open = site.lab.recruiting_open -%}
 {%- capture mailto -%}mailto:{{ site.lab.pi.email }}?subject={{ '[' | append: site.lab.subject_tag | append: '] ' | uri_escape }}{%- endcapture -%}
 {%- capture mailto_intern -%}mailto:{{ site.lab.pi.email }}?subject={{ '[' | append: site.lab.subject_tag | append: '] Your Name (Intern)' | uri_escape }}{%- endcapture -%}
+{%- capture admissions_links -%}(<a href="{{ site.lab.admissions_url }}"{% include external.html href=site.lab.admissions_url %}>Korean</a> / <a href="{{ site.lab.admissions_url_en }}"{% include external.html href=site.lab.admissions_url_en %}>English</a>){%- endcapture -%}
 {%- capture program -%}{% if site.lab.internship_url != "" %}<a href="{{ site.lab.internship_url }}"{% include external.html href=site.lab.internship_url %}>GIST research internship program</a>{% else %}GIST research internship program{% endif %}{%- endcapture -%}
 
 <div class="gut" style="padding-bottom:88px">
@@ -28,8 +29,8 @@ flag: show_join
       <p class="status-label"><span class="dot" aria-hidden="true"></span>{% if open %}Now recruiting{% else %}Not recruiting{% endif %}</p>
       <p class="t">{% if open %}{{ site.lab.recruiting.open_headline }}{% else %}{{ site.lab.recruiting.closed_headline }}{% endif %}</p>
       {%- if open -%}
-      {%- capture admissions_link %}<a href="{{ site.lab.admissions_url }}"{% include external.html href=site.lab.admissions_url %}>GIST graduate admissions</a>{% endcapture -%}
-      <p class="d">{{ site.lab.recruiting.open_body | replace: "GIST graduate admissions", admissions_link }}</p>
+      {%- capture admissions_phrase %}GIST graduate admissions {{ admissions_links }}{% endcapture -%}
+      <p class="d">{{ site.lab.recruiting.open_body | replace: "GIST graduate admissions", admissions_phrase }}</p>
       {%- for note in site.lab.recruiting.open_notes %}<p class="d">{{ note | replace: "summer and winter research internships", '<a href="#internship">summer and winter research internships</a>' | replace: "Postdoctoral researchers", '<a href="#postdoc">Postdoctoral researchers</a>' }}</p>{% endfor -%}
       {%- else -%}
       <p class="d">{{ site.lab.recruiting.closed_body }}</p>
@@ -43,11 +44,11 @@ flag: show_join
   <div class="promo">
     <p class="promo-label">Official GIST programs</p>
     <p class="promo-t">About the research internship program for summer and winter breaks</p>
-    <p class="promo-d">GIST runs official summer and winter research internships for undergraduates, with support from the institute. It is the best way to see what our research is like day to day, and we strongly prefer that students complete an internship before applying to our graduate program.</p>
+    <p class="promo-d">Undergraduates can join the lab as interns at any time of year. During breaks, GIST also runs official summer and winter research internships with support from the institute. An internship is the best way to see what our research is like day to day, and we strongly prefer that students complete one before applying to our graduate program.</p>
     <p class="promo-note">We recommend meeting with the PI before you apply.</p>
     <ol class="steps">
-      <li><p class="sn">Step 1</p><p class="st">Meet with the PI first</p><p class="sd">Email the PI to set up a short meeting before you apply, so we can talk about your interests and a project that fits. Use the subject line <span class="c-ink" style="font-weight:600">[{{ site.lab.subject_tag }}] Your Name (Intern)</span>.</p></li>
-      <li><p class="sn">Step 2</p><p class="st">Apply through the {{ program }}</p><p class="sd">Once the call is posted, apply through the program on the GIST website.</p></li>
+      <li><p class="sn">Step 1</p><p class="st">Meet with the PI first</p><p class="sd">Email the PI to set up a short meeting before you apply, so we can talk about your interests and a project that fits. Use the subject line <span class="c-ink" style="font-weight:600">[{{ site.lab.subject_tag }}] Your Name (Intern)</span> and attach your CV and academic transcript.</p></li>
+      <li><p class="sn">Step 2</p><p class="st">Apply through the {{ program }}</p><p class="sd">For a summer or winter internship, apply on the GIST website once the call is posted.</p></li>
     </ol>
     <a class="btn cta btn-solid" href="{{ mailto_intern }}">Email the PI about an internship</a>
   </div>
@@ -61,7 +62,7 @@ flag: show_join
   <div class="bar" aria-hidden="true"></div>
   <div class="sec-head"><h2>How to apply</h2></div>
   <div style="margin-top:20px;max-width:var(--measure-join);display:flex;flex-direction:column;gap:14px">
-    <p class="t-16 c-prose pretty">If you are interested in joining, please email the PI. Contacting the lab and applying to the graduate program are separate steps. Admission is handled by the institute, and the <a href="{{ site.lab.admissions_url }}"{% include external.html href=site.lab.admissions_url %}>GIST graduate admissions site</a> carries the schedule and the required documents.</p>
+    <p class="t-16 c-prose pretty">If you are interested in joining, please email the PI. Contacting the lab and applying to the graduate program are separate steps. Admission is handled by the institute, and the GIST graduate admissions site {{ admissions_links }} carries the schedule and the required documents.</p>
     <p class="t-16 c-prose pretty">Please use the subject line <span class="c-ink" style="font-weight:600">[{{ site.lab.subject_tag }}] Your Name (Ph.D. / M.S. / Intern)</span>, keeping the one that applies, and include:</p>
     <ul class="bullets t-16 c-prose">
       <li>your CV, as a PDF</li>

@@ -58,18 +58,18 @@ lab:
   # cycle, so it lives in one place rather than inside the page markup.
   recruiting:
     # No dates here on purpose: the admissions office owns the schedule, and
-    # the phrase "GIST graduate admissions" in open_body becomes a link to
-    # admissions_url on the page.
-    open_headline: "Ph.D., M.S., and undergraduate researchers for Fall 2027"
+    # the phrase "GIST graduate admissions" in open_body is followed by Korean
+    # and English links to admissions_url and admissions_url_en on the page.
+    open_headline: "Ph.D. and M.S. students for Fall 2027, and undergraduate interns year-round"
     open_body: >-
-      Applications go through GIST graduate admissions. We recommend emailing
-      the PI before the application period opens.
+      Graduate applications go through GIST graduate admissions. We recommend
+      emailing the PI before the application period opens.
     # Each line below is optional. "summer and winter research internships"
     # links to the internship section, "Postdoctoral researchers" to the postdoc one.
     open_notes:
       - >-
-        Undergraduates can join through GIST's summer and winter research
-        internships.
+        Undergraduates can intern at any time of year, including through GIST's
+        summer and winter research internships.
       - >-
         We also have one funded one-year postdoctoral position starting in 2027
         or 2028. See Postdoctoral researchers below.
@@ -78,9 +78,11 @@ lab:
       Watch this page for the next intake, or email the PI to be told when it
       opens.
 
-  # GIST's graduate admissions site — the schedule and required documents live
-  # there, not here, so the Join page links to it rather than restating it.
+  # GIST's graduate admissions sites, in Korean and in English — the schedule
+  # and required documents live there, not here, so the Join page links to them
+  # rather than restating them.
   admissions_url: "https://www.gist.ac.kr/gadm/main.html"
+  admissions_url_en: "https://www.gist.ac.kr/iadm/main.html"
 
   # Subject-line tag applicants are asked to use.
   subject_tag: "GIST Application"

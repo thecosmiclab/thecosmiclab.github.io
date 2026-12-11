@@ -90,8 +90,9 @@
     - { name: "Yingyan (Celine) Lin" }
     - { name: "Won Woo Ro" }
   awards: []
-  labels: ["To appear"]
-  links: []
+  labels: []
+  links:
+    - { label: Paper, href: "https://pact2026.github.io/program/papers/pact26-final39.pdf" }
   bibtex: |
     @inproceedings{lee2026slgs,
       author       = {Seunghyun Lee and
@@ -106,8 +107,7 @@
                       Splatting},
       booktitle    = {Proceedings of the International Conference on Parallel Architectures
                       and Compilation Techniques, {PACT} 2026},
-      year         = {2026},
-      note         = {To appear}
+      year         = {2026}
     }
 
 - id: p-mxffp
@@ -680,7 +680,7 @@
                       Jiwon Lee and
                       Myung Kuk Yoon and
                       Won Woo Ro},
-      title        = {Early-Adaptor: An Adaptive Framework forProactive {UVM} Memory Management},
+      title        = {Early-Adaptor: An Adaptive Framework for Proactive {UVM} Memory Management},
       booktitle    = {{IEEE} International Symposium on Performance Analysis of Systems
                       and Software, {ISPASS} 2023, Raleigh, NC, USA, April 23-25, 2023},
       pages        = {248--258},
